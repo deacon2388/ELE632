@@ -9,11 +9,11 @@ P = 1000 # principle amount
 
 n = np.arange(0, 12)
 j = 0
-x = lambda n:P if n==0 else 100*n # C2 and C3
+x = lambda n:P if n==0 else 100*n # b2 and b3
 
-y = lambda n: x(n) if n==0 else (1+r)*y(n-1) #C2
+#y = lambda n: x(n) if n==0 else (1+r)*y(n-1) #b2
 
-#y = lambda n: x(n) if n==0 else (1+r)*y(n-1)+x(n) #C3
+y = lambda n: x(n) if n==0 else (1+r)*y(n-1)+x(n) #b3
 
 # no deposit made
 for i in range(12):
