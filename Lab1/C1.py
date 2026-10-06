@@ -4,16 +4,12 @@ from scipy import signal
 D = 0 
 G = 3 
 H = 0 
-
-
 def max_filter(x, N):
     M = len(x)
     y = np.zeros(M)
     
     for n in range(N - 1, M):
-        
         window = x[n - (N - 1) : n + 1]
-        
         y[n] = np.amax(window)
     return y
 
